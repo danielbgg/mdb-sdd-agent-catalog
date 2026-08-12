@@ -1,0 +1,18 @@
+.ttl-alert {
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  font-size: 0.88rem;
+  border: 1px solid transparent;
+}
+
+.ttl-alert--valid {
+  background: var(--state-warning-bg);
+  color: var(--state-warning-fg);
+  border-color: var(--state-warning-border);
+}
+
+.ttl-alert--expired {
+  background: var(--state-expired-bg);
+  color: var(--state-expired-fg);
+  border-color: var(--state-expired-border);
+}

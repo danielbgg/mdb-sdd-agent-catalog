@@ -1,0 +1,58 @@
+.search-result {
+  padding: var(--space-3) var(--space-4);
+}
+
+.search-result__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.search-result__score {
+  background: var(--state-ready-bg);
+  color: var(--state-ready-fg);
+  border: 1px solid var(--state-ready-border);
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.search-result__lang {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 1px 8px;
+}
+
+.search-result__path {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-primary);
+}
+
+.search-result__content {
+  margin: var(--space-3) 0 0;
+  background: #0f1c2b;
+  color: #e6edf5;
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  max-height: 84px;
+  transition: max-height 0.2s ease;
+}
+
+.search-result__content.is-expanded {
+  max-height: 480px;
+}
+
+.search-result__content code {
+  white-space: pre;
+}

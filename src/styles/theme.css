@@ -1,0 +1,54 @@
+:root {
+  /* Paleta corporativa sóbria */
+  --color-bg: #f4f6f9;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f8fafc;
+  --color-border: #d9e0ea;
+  --color-text: #1c2733;
+  --color-text-muted: #5b6b7d;
+  --color-primary: #0b5cad;
+  --color-primary-hover: #094a8c;
+  --color-primary-contrast: #ffffff;
+
+  /* Cores por estado de execução */
+  --state-ready-bg: #e3f5ea;
+  --state-ready-fg: #10743a;
+  --state-ready-border: #7fc79a;
+
+  --state-processing-bg: #e4eefb;
+  --state-processing-fg: #0b5cad;
+  --state-processing-border: #86b4e6;
+
+  --state-warning-bg: #fdf3e0;
+  --state-warning-fg: #9a6212;
+  --state-warning-border: #e6c07f;
+
+  --state-failed-bg: #fbe6e6;
+  --state-failed-fg: #a31d1d;
+  --state-failed-border: #e69090;
+
+  --state-expired-bg: #eceff2;
+  --state-expired-fg: #5b6b7d;
+  --state-expired-border: #c4ccd6;
+
+  /* Tipografia e espaçamento */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --shadow-sm: 0 1px 2px rgba(16, 30, 45, 0.08);
+  --shadow-md: 0 4px 14px rgba(16, 30, 45, 0.1);
+
+  --maxw: 1120px;
+}
